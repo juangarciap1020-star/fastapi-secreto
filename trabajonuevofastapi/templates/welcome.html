@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bienvenido</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+ 
+</head>
+<body>
+  <div class="grid-overlay"></div>
+
+  <div class="card">
+    <div class="checkmark">✓</div>
+
+    <p class="greeting">Acceso autorizado</p>
+    <h1>Hola, <span>{{ name }}</span></h1>
+    <p class="description">
+      Tu sesión ha sido iniciada correctamente. Ya puedes acceder a todos los recursos disponibles.
+    </p>
+
+    <div class="meta">
+      <span class="meta-dot"></span>
+      Sesión activa como &nbsp;<strong>{{ username }}</strong>
+    </div>
+
+    <div class="actions">
+      <a href="#" class="btn btn-primary">Ir al panel →</a>
+      <a href="/logout" class="btn btn-secondary">Cerrar sesión</a>
+    </div>
+  </div>
+</body>
+</html>
